@@ -1,0 +1,8 @@
+frontend/node_modules
+# Python
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+# Node (if you have frontend)
+node_modules/
